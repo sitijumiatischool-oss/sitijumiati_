@@ -17,7 +17,6 @@ function pesanPaket(namaPaket, harga) {
     }
 }
 
-
 // 2. Fungsi Simulasi Hitung Estimasi Biaya
 function hitungEstimasi() {
     let paketSelect = document.getElementById("pilihan-paket");
